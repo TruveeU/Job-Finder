@@ -1,0 +1,42 @@
+.analytics-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.analytics-container h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.bars-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bar-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.bar-label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.bar-background {
+  height: 24px;
+  background-color: #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 12px;
+  transition: width 0.5s;
+}
